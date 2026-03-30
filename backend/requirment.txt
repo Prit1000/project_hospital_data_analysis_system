@@ -1,0 +1,7 @@
+pdf2image
+numpy
+pandas
+opencv_python
+pytesseract
+fastapi[all]
+pillow
